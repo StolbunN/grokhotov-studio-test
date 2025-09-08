@@ -1,0 +1,34 @@
+:root {
+  --font-family: "Lato", sans-serif;
+  --second-family: "Roboto", sans-serif;
+
+  --black: #1f2432;
+  --gray: #797b86;
+  --gray-dark: #90a2b5;
+  --gray-dark-hover: #656f7a;
+  --white: #fff;
+  --bg-section: #f6f8fa;
+  --primary: #0069b4;
+}
+
+body{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+button {
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+}

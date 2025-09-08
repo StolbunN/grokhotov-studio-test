@@ -1,0 +1,242 @@
+[
+  {
+    "id": "G2H1060",
+    "image": "product-2.png",
+    "name": "BXC",
+    "description": "Вытяжное устройство для механической системы вентиляции",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1061",
+    "image": "product-1.png",
+    "name": "G2H",
+    "description": "Многофункциональное вытяжное устройство для естественной и гибридной вентиляции   ",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1062",
+    "image": "product-3.png",
+    "name": "GHN",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1063",
+    "image": "product-4.png",
+    "name": "TDA",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1064",
+    "image": "product-2.png",
+    "name": "BXC",
+    "description": "Вытяжное устройство для механической системы вентиляции",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1065",
+    "image": "product-1.png",
+    "name": "G2H",
+    "description": "Многофункциональное вытяжное устройство для естественной и гибридной вентиляции   ",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1066",
+    "image": "product-3.png",
+    "name": "GHN",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1067",
+    "image": "product-4.png",
+    "name": "TDA",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1060",
+    "image": "product-2.png",
+    "name": "BXC",
+    "description": "Вытяжное устройство для механической системы вентиляции",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1061",
+    "image": "product-1.png",
+    "name": "G2H",
+    "description": "Многофункциональное вытяжное устройство для естественной и гибридной вентиляции   ",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1062",
+    "image": "product-3.png",
+    "name": "GHN",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1063",
+    "image": "product-4.png",
+    "name": "TDA",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1060",
+    "image": "product-2.png",
+    "name": "BXC",
+    "description": "Вытяжное устройство для механической системы вентиляции",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1061",
+    "image": "product-1.png",
+    "name": "G2H",
+    "description": "Многофункциональное вытяжное устройство для естественной и гибридной вентиляции   ",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1062",
+    "image": "product-3.png",
+    "name": "GHN",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1063",
+    "image": "product-4.png",
+    "name": "TDA",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1060",
+    "image": "product-2.png",
+    "name": "BXC",
+    "description": "Вытяжное устройство для механической системы вентиляции",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1061",
+    "image": "product-1.png",
+    "name": "G2H",
+    "description": "Многофункциональное вытяжное устройство для естественной и гибридной вентиляции   ",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1062",
+    "image": "product-3.png",
+    "name": "GHN",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1063",
+    "image": "product-4.png",
+    "name": "TDA",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1060",
+    "image": "product-2.png",
+    "name": "BXC",
+    "description": "Вытяжное устройство для механической системы вентиляции",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1061",
+    "image": "product-1.png",
+    "name": "G2H",
+    "description": "Многофункциональное вытяжное устройство для естественной и гибридной вентиляции   ",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1062",
+    "image": "product-3.png",
+    "name": "GHN",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  },
+  {
+    "id": "G2H1063",
+    "image": "product-4.png",
+    "name": "TDA",
+    "description": "Вытяжное устройство с датчиком присутствия",
+    "minPriceRub": 6848,
+    "maxPriceRub": 56584,
+    "minPriceEur": 77.60,
+    "maxPriceEur": 643.86
+  }
+]
